@@ -136,3 +136,32 @@ export default function AuthShell({ children }) {
     </div>
   );
 }
+
+/**
+ * Split layout used by Login and Register: colored brand panel (left) + form area (right).
+ * Colors come from the shadcn theme tokens (primary / primary-foreground), so the panel is always
+ * colored — in light and dark mode — and follows your theme if you change --primary in index.css.
+ * On phones the panel becomes a slim colored bar with the logo above the form.
+ */
+// export default function AuthShell({ children }) {
+//   return (
+//     <div className="flex min-h-screen flex-col bg-background lg:flex-row">
+//       <aside className="flex flex-col gap-7 bg-primary px-6 py-6 text-primary-foreground sm:px-12 lg:w-[44%] lg:max-w-[560px] lg:py-12">
+//         <div className="flex items-center gap-2.5">
+//           <span className="flex h-9 w-9 items-center justify-center rounded-md bg-primary-foreground font-bold text-primary" aria-hidden="true">H</span>
+//           <span className="text-lg font-bold">Harbor Admin</span>
+//         </div>
+//         <div className="hidden lg:mt-auto lg:block">
+//           <h1 className="text-4xl font-bold leading-tight">Run accounts, billing and projects from one place.</h1>
+//           <ul className="mt-7 flex flex-col gap-3.5 text-primary-foreground/85">
+//             <li className="flex gap-2.5"><span className="font-bold text-primary-foreground" aria-hidden="true">✓</span>Tables with filters, search and pagination</li>
+//             <li className="flex gap-2.5"><span className="font-bold text-primary-foreground" aria-hidden="true">✓</span>Kanban boards for every team</li>
+//             <li className="flex gap-2.5"><span className="font-bold text-primary-foreground" aria-hidden="true">✓</span>Role-based access and audit history</li>
+//           </ul>
+//         </div>
+//         <div className="hidden text-sm text-primary-foreground/70 lg:block">© {new Date().getFullYear()} Harbor</div>
+//       </aside>
+//       <main className="flex flex-1 justify-center px-5 py-10 sm:px-8 lg:items-start lg:py-14">{children}</main>
+//     </div>
+//   );
+// }

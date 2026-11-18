@@ -49,6 +49,7 @@ import BillingProposals from 'pages/billing/BillingProposals';
 import Communication from 'pages/Communication';
 import TeamMembers from 'pages/firmTemplates/TeamsPage';
 import Inbox from 'pages/Inbox';
+
 /**
  * Menu paths that already have a real screen (keys in lowercase).
  * Every other menu path shows the Placeholder page.
